@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #000;
+  color: #e7e9ea;
+  width: 320px;
+}
+
+.eka-popup { padding: 16px; }
+
+.eka-baslik { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.eka-logo { display: flex; align-items: center; gap: 10px; }
+
+.eka-logo-daire {
+  width: 36px; height: 36px;
+  background: #1d9bf0;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.eka-logo-ad { font-size: 16px; font-weight: 800; color: #e7e9ea; }
+.eka-logo-versiyon { font-size: 10px; color: #71767b; }
+
+.eka-durum {
+  padding: 4px 10px; border-radius: 9999px; font-size: 10px; font-weight: 700;
+  background: rgba(0,186,124,0.15); color: #00ba7c; border: 1px solid rgba(0,186,124,0.3);
+}
+.eka-durum.aktif { background: rgba(29,155,240,0.15); color: #1d9bf0; border-color: rgba(29,155,240,0.3); animation: nabiz 2s infinite; }
+
+@keyframes nabiz { 0%,100% { opacity: 1; } 50% { opacity: 0.6; } }
+
+.eka-kartlar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+
+.eka-kart {
+  background: #16181c; border: 1px solid #2f3336; border-radius: 12px; padding: 12px; text-align: center;
+}
+.eka-kart.kirmizi { border-color: rgba(244,33,46,0.3); }
+.eka-kart-deger { font-size: 22px; font-weight: 800; }
+.eka-kart.kirmizi .eka-kart-deger { color: #f4212e; }
+.eka-kart-etiket { font-size: 10px; color: #71767b; margin-top: 2px; }
+
+.eka-ilerleme-kutu {
+  display: flex; align-items: center; justify-content: space-between;
+  background: #16181c; border: 1px solid #2f3336;
+  border-radius: 12px; padding: 10px 14px; margin-bottom: 14px;
+}
+.eka-ilerleme-metin { font-size: 11px; font-weight: 600; color: #1d9bf0; flex: 1; }
+.eka-ilerleme-sayi { font-size: 16px; font-weight: 800; color: #e7e9ea; margin-left: 8px; }
+
+.eka-butonlar { display: flex; flex-direction: column; gap: 8px; }
+
+.eka-btn {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 10px 16px; border: none; border-radius: 9999px;
+  font-family: inherit; font-size: 13px; font-weight: 700;
+  cursor: pointer; transition: all 0.15s; width: 100%;
+}
+.eka-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.eka-btn-ana { background: #1d9bf0; color: white; }
+.eka-btn-ana:hover { background: #1a8cd8; }
+.eka-btn-ana:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.eka-btn-durdur { background: rgba(244,33,46,0.15); color: #f4212e; border: 1px solid rgba(244,33,46,0.3); }
+.eka-btn-durdur:hover { background: rgba(244,33,46,0.25); }
+
+.eka-btn-ikincil { background: transparent; color: #e7e9ea; border: 1px solid #2f3336; }
+.eka-btn-ikincil:hover { background: #16181c; }
+
+.eka-altlik { text-align: center; font-size: 10px; color: #71767b; margin-top: 14px; padding-top: 10px; border-top: 1px solid #2f3336; }
